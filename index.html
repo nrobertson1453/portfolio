@@ -10,26 +10,38 @@
             margin: 0;
             padding: 0;
             width: 100%;
-            height: 100%;
-            overflow: hidden;
         }
 
-        iframe {
+        .portfolio {
             width: 100%;
-            height: 100%;
+            height: 100vh;      /* fills the first screen */
             border: none;
+            display: block;
+        }
+
+        .poster-section {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        .poster-section object {
+            width: 100%;
+            max-width: 1200px;
+            height: 800px;
+            border: 1px solid #ccc;
         }
     </style>
 </head>
 
 <body>
-    <iframe src="portfolio.pdf" title="Portfolio"></iframe>
-    <section style="text-align:center; margin:40px 0;">
-  <object data="poster.pdf" type="application/pdf"
-          style="width:100%; max-width:1200px; height:800px; border:1px solid #ccc;">
-    <p>Your browser can't display the PDF here.
-       <a href="poster.pdf">Open the poster (PDF)</a></p>
-  </object>
-  <p><a href="poster.pdf">Open full-size PDF</a></p>
-</section>
+    <iframe class="portfolio" src="portfolio.pdf" title="Portfolio"></iframe>
+
+    <section class="poster-section" id="poster">
+        <object data="poster.pdf" type="application/pdf">
+            <p>Your browser can't display the PDF here.
+               <a href="poster.pdf">Open the poster (PDF)</a></p>
+        </object>
+        <p><a href="poster.pdf">Open full-size PDF</a></p>
+    </section>
 </body>
+</html>
